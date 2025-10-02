@@ -28,7 +28,7 @@
           <a class="nav-link {{request()->is("eskul") ? "active" : false}}"  href="/eskul">Ekstrakurikuler</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link {{request()->is("galeri") ? "active" : false}}"  href="/galeri">Galeri dll</a>
+          <a class="nav-link {{request()->is("galeri") ? "active" : false}}"  href="/galeri">Galeri</a>
         </li>
       </ul>
       <form class="d-flex" role="search">
