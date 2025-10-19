@@ -11,4 +11,5 @@ class EskulController extends Controller
         $data = Eskul::all();
         return view ('eskul' , compact('data'));
     }
+    
 }

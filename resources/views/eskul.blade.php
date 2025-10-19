@@ -1,35 +1,26 @@
 <x-navbar />
 
-   <div class="container">
-    <div class="row my-5">
-        <div class="col-md-12">
+<!--section eskul-->
+<div class="container py-5">
+    <div class="fw-semibold fs-2 text-center mb-3">
+            <b class="text-warning">Ekstrakurikuler</b>
         </div>
-    </div>
 
-    <!-- SECTION ESKUL -->
-    <div class="row">
-        <div class="cols-12">
-            <div class="card">
-                <div class="card-header bg-primary text-center">ESKTRAKURIKULER SMKN 4 TASIKMALAYA</div>
-            </div>
-            <div class="row my-5">
-                @foreach ($data as $item)
-                <div class="col-4 my-3">
-                <div class="card">
-                    <div class="card-header"><img width="50%" height="50%" src="{{$item->foto}}"></div>
-                        <div class="card-body text-center">{{$item->nama}}</div>
-                    </div>
+    <div class="row gx-4 gy-4 justify-content-center">
+        {{-- Looping setiap item eskul --}}
+        @foreach ($data as $item)
+        <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex">
+            <div class="card shadow-sm w-100 text-center d-flex flex-column">
+                <div class="card-body d-flex flex-column align-items-center">
+                    <img src="{{ $item->foto }}" alt="{{ $item->nama }}" class="rounded-circle mb-3" width="120" height="120" style="object-fit:cover;">
+                    <h5 class="card-title mb-0">{{ $item->nama }}</h5>
                 </div>
-
-                @endforeach
             </div>
-            
-         </div>
+        </div>
+        @endforeach
     </div>
-        <!-- TUTUP SECTION ESKUL-->
+</div>
+<!--tutup section eskul-->
 
+<br><br>
 <x-footer />
-   
-    </div>
-   </body>
-</html>
